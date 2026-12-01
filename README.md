@@ -1,6 +1,10 @@
 # GLP-1 Evidence Radar
 Browse metabolic drug research by ingredient or clinical question. The standalone dashboard pairs PubMed publications with ClinicalTrials.gov registrations, highlights changes observed over the past seven days and includes three source-linked safety readings.
 
+## Python and SQL research
+
+[Compare the designs of four STEP and SURMOUNT trials](research/trial-design/README.md), including enrollment, geographic coverage and primary outcome timing.
+
 ## Open the dashboard
 Open `reports/index.html` in a browser. The snapshot works offline. Source links open the publication or registry entry. The weekly feed shows up to ten recent updates from retained history, relative to the last collection. Each source's first import is listed separately.
 

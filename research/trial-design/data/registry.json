@@ -1,0 +1,1574 @@
+[
+  {
+    "label": "STEP 1",
+    "source": "https://clinicaltrials.gov/api/v2/studies/NCT03548935?fields=NCTId%2CBriefTitle%2CEnrollmentInfo%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeTimeFrame%2CLocationCountry%2CLastUpdatePostDate%2CLeadSponsorName",
+    "protocol": {
+      "identificationModule": {
+        "nctId": "NCT03548935",
+        "briefTitle": "STEP 1: Research Study Investigating How Well Semaglutide Works in People Suffering From Overweight or Obesity"
+      },
+      "statusModule": {
+        "lastUpdatePostDateStruct": {
+          "date": "2021-11-19"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "leadSponsor": {
+          "name": "Novo Nordisk A/S"
+        }
+      },
+      "designModule": {
+        "enrollmentInfo": {
+          "count": 1961,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Change in Body Weight (%)",
+            "timeFrame": "Baseline (week 0) to week 68"
+          },
+          {
+            "measure": "Participants Who Achieve 5 or More Percent Body Weight Reduction (Yes/no)",
+            "timeFrame": "After week 68"
+          }
+        ]
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Belgium"
+          },
+          {
+            "country": "Belgium"
+          },
+          {
+            "country": "Belgium"
+          },
+          {
+            "country": "Belgium"
+          },
+          {
+            "country": "Belgium"
+          },
+          {
+            "country": "Bulgaria"
+          },
+          {
+            "country": "Bulgaria"
+          },
+          {
+            "country": "Bulgaria"
+          },
+          {
+            "country": "Bulgaria"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Denmark"
+          },
+          {
+            "country": "Finland"
+          },
+          {
+            "country": "Finland"
+          },
+          {
+            "country": "France"
+          },
+          {
+            "country": "France"
+          },
+          {
+            "country": "France"
+          },
+          {
+            "country": "France"
+          },
+          {
+            "country": "France"
+          },
+          {
+            "country": "France"
+          },
+          {
+            "country": "France"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Poland"
+          },
+          {
+            "country": "Poland"
+          },
+          {
+            "country": "Poland"
+          },
+          {
+            "country": "Poland"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Taiwan"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "label": "STEP 2",
+    "source": "https://clinicaltrials.gov/api/v2/studies/NCT03552757?fields=NCTId%2CBriefTitle%2CEnrollmentInfo%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeTimeFrame%2CLocationCountry%2CLastUpdatePostDate%2CLeadSponsorName",
+    "protocol": {
+      "identificationModule": {
+        "nctId": "NCT03552757",
+        "briefTitle": "Research Study Investigating How Well Semaglutide Works in People With Type 2 Diabetes Suffering From Overweight or Obesity"
+      },
+      "statusModule": {
+        "lastUpdatePostDateStruct": {
+          "date": "2021-11-09"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "leadSponsor": {
+          "name": "Novo Nordisk A/S"
+        }
+      },
+      "designModule": {
+        "enrollmentInfo": {
+          "count": 1210,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Change in Body Weight (%) - Semaglutide 2.4 mg Versus Placebo",
+            "timeFrame": "Baseline (week 0) to week 68"
+          },
+          {
+            "measure": "Participants Who Achieve (Yes/no): Body Weight Reduction ≥5% - Semaglutide 2.4 mg Versus Placebo",
+            "timeFrame": "At week 68"
+          }
+        ]
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Canada"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Germany"
+          },
+          {
+            "country": "Greece"
+          },
+          {
+            "country": "Greece"
+          },
+          {
+            "country": "Greece"
+          },
+          {
+            "country": "Greece"
+          },
+          {
+            "country": "Greece"
+          },
+          {
+            "country": "Greece"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "South Africa"
+          },
+          {
+            "country": "South Africa"
+          },
+          {
+            "country": "South Africa"
+          },
+          {
+            "country": "South Africa"
+          },
+          {
+            "country": "South Africa"
+          },
+          {
+            "country": "South Africa"
+          },
+          {
+            "country": "Spain"
+          },
+          {
+            "country": "Spain"
+          },
+          {
+            "country": "Spain"
+          },
+          {
+            "country": "Spain"
+          },
+          {
+            "country": "Spain"
+          },
+          {
+            "country": "Spain"
+          },
+          {
+            "country": "Spain"
+          },
+          {
+            "country": "Spain"
+          },
+          {
+            "country": "United Arab Emirates"
+          },
+          {
+            "country": "United Arab Emirates"
+          },
+          {
+            "country": "United Arab Emirates"
+          },
+          {
+            "country": "United Arab Emirates"
+          },
+          {
+            "country": "United Arab Emirates"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          },
+          {
+            "country": "United Kingdom"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "label": "SURMOUNT-1",
+    "source": "https://clinicaltrials.gov/api/v2/studies/NCT04184622?fields=NCTId%2CBriefTitle%2CEnrollmentInfo%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeTimeFrame%2CLocationCountry%2CLastUpdatePostDate%2CLeadSponsorName",
+    "protocol": {
+      "identificationModule": {
+        "nctId": "NCT04184622",
+        "briefTitle": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight"
+      },
+      "statusModule": {
+        "lastUpdatePostDateStruct": {
+          "date": "2025-07-24"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "leadSponsor": {
+          "name": "Eli Lilly and Company"
+        }
+      },
+      "designModule": {
+        "enrollmentInfo": {
+          "count": 2539,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Percent Change From Baseline in Body Weight (Primary Treatment Period)",
+            "timeFrame": "Baseline, Week 72"
+          },
+          {
+            "measure": "Percentage of Participants Who Achieve ≥5% Body Weight Reduction (Primary Treatment Period)",
+            "timeFrame": "Week 72"
+          }
+        ]
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "China"
+          },
+          {
+            "country": "China"
+          },
+          {
+            "country": "China"
+          },
+          {
+            "country": "China"
+          },
+          {
+            "country": "China"
+          },
+          {
+            "country": "China"
+          },
+          {
+            "country": "China"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Mexico"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Taiwan"
+          },
+          {
+            "country": "Taiwan"
+          },
+          {
+            "country": "Taiwan"
+          },
+          {
+            "country": "Taiwan"
+          },
+          {
+            "country": "Taiwan"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "label": "SURMOUNT-2",
+    "source": "https://clinicaltrials.gov/api/v2/studies/NCT04657003?fields=NCTId%2CBriefTitle%2CEnrollmentInfo%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeTimeFrame%2CLocationCountry%2CLastUpdatePostDate%2CLeadSponsorName",
+    "protocol": {
+      "identificationModule": {
+        "nctId": "NCT04657003",
+        "briefTitle": "A Study of Tirzepatide (LY3298176) in Participants With Type 2 Diabetes Who Have Obesity or Are Overweight"
+      },
+      "statusModule": {
+        "lastUpdatePostDateStruct": {
+          "date": "2024-04-08"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "leadSponsor": {
+          "name": "Eli Lilly and Company"
+        }
+      },
+      "designModule": {
+        "enrollmentInfo": {
+          "count": 938,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Percent Change From Baseline in Body Weight",
+            "timeFrame": "Baseline, Week 72"
+          },
+          {
+            "measure": "Percentage of Participants Who Achieve ≥5% Body Weight Reduction From Baseline",
+            "timeFrame": "Week 72"
+          }
+        ]
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "United States"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Argentina"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "Brazil"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "India"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Japan"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Puerto Rico"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Russia"
+          },
+          {
+            "country": "Taiwan"
+          },
+          {
+            "country": "Taiwan"
+          },
+          {
+            "country": "Taiwan"
+          },
+          {
+            "country": "Taiwan"
+          },
+          {
+            "country": "Taiwan"
+          }
+        ]
+      }
+    }
+  }
+]
