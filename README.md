@@ -1,9 +1,12 @@
 # GLP-1 Evidence Radar
-Browse metabolic drug research by ingredient or clinical question. The standalone dashboard pairs PubMed publications with ClinicalTrials.gov registrations, highlights changes observed over the past seven days and includes three source-linked safety readings.
 
-## Python and SQL research
+Track GLP-1 and related drug research from universities and pharmaceutical companies through PubMed papers and ClinicalTrials.gov records. The dashboard organizes evidence by drug and research question, including studies of semaglutide, tirzepatide and triple-receptor agonists.
 
-[Compare the designs of four STEP and SURMOUNT trials](research/trial-design/README.md), including enrollment, geographic coverage and primary outcome timing.
+## Featured analysis
+
+How comparable are four major obesity trials? Python collects the STEP 1, STEP 2, SURMOUNT-1 and SURMOUNT-2 registry records. SQL compares enrollment, geographic coverage and when each study measured its primary outcomes. SURMOUNT-1 enrolled the most participants (2,539), while STEP 1 listed sites in the most countries or territories (17).
+
+[Read the study](research/trial-design/README.md) · [Explore the results](research/trial-design/results.md) · [View the SQL](research/trial-design/analysis.sql)
 
 ## Open the dashboard
 Open `reports/index.html` in a browser. The snapshot works offline. Source links open the publication or registry entry. The weekly feed shows up to ten recent updates from retained history, relative to the last collection. Each source's first import is listed separately.
