@@ -1,15 +1,19 @@
 # GLP-1 Evidence Radar
 
-Last collection (UTC): 2026-12-05T19:19:29+00:00
+Last collection (UTC): 2026-12-06T19:19:57+00:00
 
-- PubMed: ok (476 records returned)
+- PubMed: ok (485 records returned)
 - ClinicalTrials.gov: ok (500 records returned)
 
 ## Latest collection
 
-- Record metadata updated: [Incretin-based therapies in psychiatry: A landscape analysis of ongoing randomized trials registered on ClinicalTrials.gov.](https://pubmed.ncbi.nlm.nih.gov/42962407/)
-- Paper added to archive: [The ocular GIP/GIPR axis: a scoping review of experimental evidence and ocular outcomes associated with dual incretin agonism.](https://pubmed.ncbi.nlm.nih.gov/43139089/)
-- Paper added to archive: [Pharmacological treatments for intermittent claudication in peripheral artery disease: A systematic review and Bayesian network meta-analysis, with separate 52-week evidence for semaglutide.](https://pubmed.ncbi.nlm.nih.gov/43138266/)
-- Paper added to archive: [Duplicate-Report Clustering and Within-Class Safety Signals for GLP-1 Receptor Agonists: A FAERS Disproportionality Analysis, 2021-2024.](https://pubmed.ncbi.nlm.nih.gov/43138018/)
-- Paper added to archive: [GLP-1RA-Based Treatment in Patients With a PCSK1 Mutation Has Profound Effects on Body Weight: Two Case Reports.](https://pubmed.ncbi.nlm.nih.gov/43137605/)
-- Paper added to archive: [GLP-1-Based Therapies in Established Heart Failure: A Phenotype-Stratified Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43140309/)
+- Paper added to archive: [Artificial intelligence-assisted development of lipid-based systems for oral peptide delivery: current evidence, translational limitations, and formulation perspectives.](https://pubmed.ncbi.nlm.nih.gov/43144438/)
+- Paper added to archive: [Cumulative GLP-1 receptor agonist exposure and nutritional deficiencies during obesity treatment: The role of weight loss.](https://pubmed.ncbi.nlm.nih.gov/43143442/)
+- Paper added to archive: [Differential risk of nephrolithiasis among individual GLP-1 receptor agonists in type 2 diabetes mellitus: A cohort study.](https://pubmed.ncbi.nlm.nih.gov/43142447/)
+- Paper added to archive: [Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.](https://pubmed.ncbi.nlm.nih.gov/43142442/)
+- Paper added to archive: [Too much of a good thing? The influence of pre-injury BMI reduction, treatment duration, and GLP-1 potency on outcomes following hip fracture surgery.](https://pubmed.ncbi.nlm.nih.gov/43142389/)
+- Paper added to archive: [First Lifetime Manic Episode Temporally Associated With Tirzepatide in a Patient With Recurrent Major Depressive Disorder: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43142688/)
+- Paper added to archive: [Efficacy and Safety of Oral GLP-1 Receptor Agonists for Weight Loss in Adults Without Diabetes: An Updated Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43140741/)
+- Paper added to archive: [GLP-1 receptor agonists and antipsychotic-associated weight gain in child and adolescent psychiatry: a review of emerging evidence.](https://pubmed.ncbi.nlm.nih.gov/43141171/)
+- Paper added to archive: [Wernicke&#x27;s Encephalopathy Following Glucagon-like Peptide-1 (GLP-1) Receptor Agonist Use: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43143955/)
+- Paper added to archive: [Musculoskeletal health in people living with obesity and the effects of glucagon-like peptide-1 receptor agonists on bone, muscle, and joints: a narrative review.](https://pubmed.ncbi.nlm.nih.gov/43140731/)
